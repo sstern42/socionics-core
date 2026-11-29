@@ -145,13 +145,28 @@ Returns the function object for a code (`'Ne'`, `'Ti'`, `'Fe'` etc).
   slide: 'Creative Thinking',
   description: 'Noticing trends and possibilities in a reality filled with unknown opportunities',
   descriptionLong: 'The function of possibility: building associative maps of what could exist rather than what does.',
-  descriptionBehaviour: 'Together, Ne is the capacity to read the external world for what it *could become* rather than what it currently is.'
+  descriptionBehaviour: 'Together, Ne is the capacity to read the external world for what it *could become* rather than what it currently is.',
+  otherNames: {
+    symbol: 'black triangle',
+    augusta: 'intuition of possibilities',
+    gulenko: { letter: 'I', latin: 'intueor' },
+    wss: { name: 'Ideas', url: 'https://worldsocionics.org/home/services/learn-socionics/extraverted-intuition/' }
+  }
 }
 ```
 
 The `slide` field is the SLIDE attitude name, a secondary descriptive label for each function used in socionics theory.
 
 `descriptionLong` and `descriptionBehaviour` are copied verbatim from the function pages on [socionicsinsight.com](https://www.socionicsinsight.com/functions/): `descriptionLong` is the page's opening "the function of…" description and `descriptionBehaviour` is the "Together, … is the capacity to…" summary, which keeps the page's Markdown emphasis.
+
+`otherNames` holds what other schools and authors call the same element, so that a term met elsewhere can be matched to its function. These are third-party terms, kept apart from the fields above and credited to their sources:
+
+- `symbol`: Augusta's symbol, described in words. The shape is the domain (triangle for intuition, circle for sensing, square for logic, right-angle for ethics) and the colour is the attitude (black for extraverted, white for introverted).
+- `augusta`: Augusta's descriptive name. This is an English rendering of the Russian, and wording varies between translators.
+- `gulenko`: the one-letter notation usually credited to Viktor Gulenko, with the Latin word each letter stands for.
+- `wss`: the World Socionics Society's name for the element, with the URL of its page on worldsocionics.org.
+
+The sources and the date they were last checked are in `data.functionNameSources`. The page built from this data is [socionicsinsight.com/functions/names/](https://www.socionicsinsight.com/functions/names/).
 
 #### `getAllFunctions()` → object[]
 Returns all 8 function objects as an array.
@@ -401,6 +416,7 @@ const { data } = require('socionics-core');
 data.types     // all 16 type objects keyed by code
 data.relations // byType lookup, relation metadata, and sources cited by stabilityConditions
 data.functions // all 8 function objects keyed by code
+data.functionNameSources // sources and checked date for each function's otherNames
 data.groups    // quadras, clubs, temperaments, work groups, and sources cited by them
 data.dichotomies // all 15 dichotomies keyed by id
 ```

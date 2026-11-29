@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.6.0
+
+- Added `otherNames` to all eight functions: what other schools and authors call the same information element. Four keys: `symbol` (Augusta's symbol in words, such as "white triangle"), `augusta` (her descriptive name in English, such as "intuition of time"), `gulenko` (`letter` and `latin`, such as T and tempus) and `wss` (`name` and `url`, the World Socionics Society's name and its page, such as Telos). The existing fields, including `name` and `slide`, are unchanged.
+- New `data/function-name-sources.json`, exported as `data.functionNameSources`: a source URL for each of the four keys and the date they were checked (29 November 2026). The WSS names were read from the eight element pages on worldsocionics.org and from Jack Oliver Aaron's "Shorthand notation for Model A" (3 March 2016); Gulenko's letters and Augusta's names from translator's notes to two of Gulenko's articles.
+- Augusta's names are English renderings and vary between translators; the README says so.
+- Tests check that each symbol agrees with the function's `attitude` and `domain`, that the eight Gulenko letters are distinct, and that each Latin word and each WSS name starts with its letter.
+
 ## 1.5.1
 
 - No em dashes in the data: 13 in the function descriptions (`descriptionLong`, `descriptionBehaviour`), 3 in the group descriptions and 4 in the relation descriptions, replaced with colons, commas or brackets to match socionicsinsight.com's house style. The function texts still match the site's function pages word for word. Also the package description and the README example. No data values other than these strings change.

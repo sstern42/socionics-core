@@ -3,6 +3,7 @@
 const typesData     = require('./data/types.json');
 const relationsData = require('./data/relations.json');
 const functionsData = require('./data/functions.json');
+const functionNameSourcesData = require('./data/function-name-sources.json');
 const groupsData    = require('./data/groups.json');
 const dichotomiesData = require('./data/dichotomies.json');
 
@@ -287,6 +288,7 @@ module.exports = {
     types:     typesData,
     relations: relationsData,
     functions: functionsData,
+    functionNameSources: functionNameSourcesData,
     groups:    groupsData,
     dichotomies: dichotomiesData
   }

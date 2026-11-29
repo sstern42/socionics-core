@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-29",
+  "note": "Names other schools and authors use for the eight information elements, held alongside the classical name and the SLIDE name. Each was read from the source listed. Augusta's descriptive names are English renderings of the Russian and vary between translators.",
+  "symbol": {
+    "label": "Augusta's symbols: shape for the domain (triangle intuition, circle sensing, square logic, right-angle ethics), black for extraverted and white for introverted",
+    "url": "https://worldsocionics.org/home/services/learn-socionics/"
+  },
+  "augusta": {
+    "label": "Augusta's descriptive names as listed by Viktor Gulenko, in English translation",
+    "url": "https://varlawend.blogspot.com/2019/01/disappear-to-reappear-functional-states.html"
+  },
+  "gulenko": {
+    "label": "One-letter notation usually credited to Viktor Gulenko, each letter the initial of a Latin word",
+    "url": "https://varlawend.blogspot.com/2019/03/man-as-system-of-types.html"
+  },
+  "wss": {
+    "label": "World Socionics Society element names, set out by Jack Oliver Aaron in \"Shorthand notation for Model A\" (3 March 2016) and used on the society's element pages",
+    "url": "https://worldsocionics.blogspot.com/2016/03/shorthand-notation-for-model-a.html"
+  }
+}
