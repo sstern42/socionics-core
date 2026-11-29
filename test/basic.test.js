@@ -62,6 +62,39 @@ assert('every function has descriptionLong',
   getAllFunctions().every(f => typeof f.descriptionLong === 'string' && /^the function of /i.test(f.descriptionLong)));
 assert('every function has descriptionBehaviour',
   getAllFunctions().every(f => typeof f.descriptionBehaviour === 'string' && f.descriptionBehaviour.startsWith(`Together, ${f.code} is the capacity to`)));
+
+section('otherNames');
+const { data: coreData } = require('../index.js');
+assert('every function has otherNames',
+  getAllFunctions().every(f => f.otherNames
+    && typeof f.otherNames.symbol === 'string'
+    && typeof f.otherNames.augusta === 'string'
+    && /^[A-Z]$/.test(f.otherNames.gulenko.letter)
+    && typeof f.otherNames.gulenko.latin === 'string'
+    && typeof f.otherNames.wss.name === 'string'
+    && /^https:\/\/worldsocionics\.org\//.test(f.otherNames.wss.url)));
+assert('symbol colour follows the attitude',
+  getAllFunctions().every(f => f.otherNames.symbol.startsWith(f.attitude === 'Extraverted' ? 'black ' : 'white ')));
+assert('symbol shape follows the domain',
+  getAllFunctions().every(f => f.otherNames.symbol.endsWith(
+    { Intuition: 'triangle', Sensing: 'circle', Logic: 'square', Ethics: 'right-angle' }[f.domain])));
+assert('Gulenko letters are the eight distinct letters',
+  getAllFunctions().map(f => f.otherNames.gulenko.letter).sort().join('') === 'EFILPRST');
+assert('each Latin word starts with its letter',
+  getAllFunctions().every(f => f.otherNames.gulenko.latin[0].toUpperCase() === f.otherNames.gulenko.letter));
+assert('each WSS name starts with the Gulenko letter',
+  getAllFunctions().every(f => f.otherNames.wss.name[0] === f.otherNames.gulenko.letter));
+assert('Ni is Telos, T, intuition of time',
+  getFunction('Ni').otherNames.wss.name === 'Telos'
+    && getFunction('Ni').otherNames.gulenko.letter === 'T'
+    && getFunction('Ni').otherNames.augusta === 'intuition of time');
+assert('the eight names in each set are distinct',
+  ['symbol', 'augusta'].every(k => new Set(getAllFunctions().map(f => f.otherNames[k])).size === 8)
+    && new Set(getAllFunctions().map(f => f.otherNames.wss.name)).size === 8);
+assert('sources cover every otherNames key',
+  ['symbol', 'augusta', 'gulenko', 'wss'].every(k => /^https:\/\//.test(coreData.functionNameSources[k].url))
+    && /^\d{4}-\d{2}-\d{2}$/.test(coreData.functionNameSources.checked));
+assert('getAllFunctions still returns 8',  getAllFunctions().length === 8);
 assert('existing description unchanged',  ne.description === 'Noticing trends and possibilities in a reality filled with unknown opportunities');
 
 // ─── Relations ───────────────────────────────────────────────────────────────

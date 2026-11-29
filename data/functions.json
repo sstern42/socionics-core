@@ -7,7 +7,19 @@
     "slide": "Creative Thinking",
     "description": "Noticing trends and possibilities in a reality filled with unknown opportunities",
     "descriptionLong": "The function of possibility: building associative maps of what could exist rather than what does.",
-    "descriptionBehaviour": "Together, Ne is the capacity to read the external world for what it *could become* rather than what it currently is."
+    "descriptionBehaviour": "Together, Ne is the capacity to read the external world for what it *could become* rather than what it currently is.",
+    "otherNames": {
+      "symbol": "black triangle",
+      "augusta": "intuition of possibilities",
+      "gulenko": {
+        "letter": "I",
+        "latin": "intueor"
+      },
+      "wss": {
+        "name": "Ideas",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/extraverted-intuition/"
+      }
+    }
   },
   "Ni": {
     "code": "Ni",
@@ -17,7 +29,19 @@
     "slide": "Reality Distillation",
     "description": "Seeing through distortions; having hunches of unfounded truth; the source of unknown ideas",
     "descriptionLong": "The function of long-range pattern: sensing where things are heading before the evidence is in.",
-    "descriptionBehaviour": "Together, Ni is the capacity to perceive the *inner logic of unfolding events*: to sense how a situation is developing and where it must inevitably lead, independent of immediate observable facts."
+    "descriptionBehaviour": "Together, Ni is the capacity to perceive the *inner logic of unfolding events*: to sense how a situation is developing and where it must inevitably lead, independent of immediate observable facts.",
+    "otherNames": {
+      "symbol": "white triangle",
+      "augusta": "intuition of time",
+      "gulenko": {
+        "letter": "T",
+        "latin": "tempus"
+      },
+      "wss": {
+        "name": "Telos",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/introverted-intuition/"
+      }
+    }
   },
   "Se": {
     "code": "Se",
@@ -27,7 +51,19 @@
     "slide": "Tactical Action",
     "description": "Living in the moment and accepting reality with a just-react response",
     "descriptionLong": "The function of physical and social dominance: an immediate, commanding presence in the here and now.",
-    "descriptionBehaviour": "Together, Se is the capacity to perceive the *immediate physical and social landscape*: who holds power, what is real, what is happening right now, and how to act decisively within it."
+    "descriptionBehaviour": "Together, Se is the capacity to perceive the *immediate physical and social landscape*: who holds power, what is real, what is happening right now, and how to act decisively within it.",
+    "otherNames": {
+      "symbol": "black circle",
+      "augusta": "volitional sensing",
+      "gulenko": {
+        "letter": "F",
+        "latin": "factor"
+      },
+      "wss": {
+        "name": "Force",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/extraverted-sensation/"
+      }
+    }
   },
   "Si": {
     "code": "Si",
@@ -37,7 +73,19 @@
     "slide": "Dynamic Stabilisation",
     "description": "Anchoring oneself to safe bets in a world that feels inherently chaotic",
     "descriptionLong": "the function of settled experience. Physical comfort, wellbeing, and a keen sense of when things drift from the known and proven.",
-    "descriptionBehaviour": "Together, Si is the capacity to perceive how comfortable and settled experience is, physically and in daily life, and to notice whenever it drifts from what is known and trusted."
+    "descriptionBehaviour": "Together, Si is the capacity to perceive how comfortable and settled experience is, physically and in daily life, and to notice whenever it drifts from what is known and trusted.",
+    "otherNames": {
+      "symbol": "white circle",
+      "augusta": "sensing of sensations",
+      "gulenko": {
+        "letter": "S",
+        "latin": "sensus"
+      },
+      "wss": {
+        "name": "Senses",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/introverted-sensation/"
+      }
+    }
   },
   "Fe": {
     "code": "Fe",
@@ -47,7 +95,19 @@
     "slide": "Social Interest",
     "description": "Concern for the roles people play and how we relate in a shared social world",
     "descriptionLong": "The function of emotional atmosphere: an active awareness of any group's feeling-state and a drive to shape it.",
-    "descriptionBehaviour": "Together, Fe is the capacity to *perceive, generate and manage emotional atmosphere*: to read the emotional state of a room and to deliberately influence it."
+    "descriptionBehaviour": "Together, Fe is the capacity to *perceive, generate and manage emotional atmosphere*: to read the emotional state of a room and to deliberately influence it.",
+    "otherNames": {
+      "symbol": "black right-angle",
+      "augusta": "ethics of emotions",
+      "gulenko": {
+        "letter": "E",
+        "latin": "emoveo"
+      },
+      "wss": {
+        "name": "Emotions",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/extraverted-feeling/"
+      }
+    }
   },
   "Fi": {
     "code": "Fi",
@@ -57,7 +117,19 @@
     "slide": "Ethical Harmony",
     "description": "Concern for harmony between self and others; the rational attitude of moral values",
     "descriptionLong": "The function of personal moral conviction: a deep, stable sense of what is right that needs no external validation.",
-    "descriptionBehaviour": "Together, Fi is the capacity to *perceive and evaluate the quality of personal relationships and inner moral states*: a quiet, stable inner map of who people are, what they mean, and whether their actions align with deeply-held values."
+    "descriptionBehaviour": "Together, Fi is the capacity to *perceive and evaluate the quality of personal relationships and inner moral states*: a quiet, stable inner map of who people are, what they mean, and whether their actions align with deeply-held values.",
+    "otherNames": {
+      "symbol": "white right-angle",
+      "augusta": "ethics of relations",
+      "gulenko": {
+        "letter": "R",
+        "latin": "relatio"
+      },
+      "wss": {
+        "name": "Relations",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/introverted-feeling/"
+      }
+    }
   },
   "Te": {
     "code": "Te",
@@ -67,7 +139,19 @@
     "slide": "Practical Results",
     "description": "Seeking practical, externally predictable results through decisive decision-making",
     "descriptionLong": "The function of results: converting possibility into measurable outcome through decisive, efficient action.",
-    "descriptionBehaviour": "Together, Te is the capacity to perceive *what works, what is factually accurate and how to organise external activity efficiently*: a rational evaluation of the objective, practical world."
+    "descriptionBehaviour": "Together, Te is the capacity to perceive *what works, what is factually accurate and how to organise external activity efficiently*: a rational evaluation of the objective, practical world.",
+    "otherNames": {
+      "symbol": "black square",
+      "augusta": "business logic",
+      "gulenko": {
+        "letter": "P",
+        "latin": "profiteor"
+      },
+      "wss": {
+        "name": "Pragmatism",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/extraverted-thinking/"
+      }
+    }
   },
   "Ti": {
     "code": "Ti",
@@ -77,6 +161,18 @@
     "slide": "Academic Knowledge",
     "description": "Seeking to understand how something works structurally; demanding complete underlying knowledge",
     "descriptionLong": "The function of internal logical structure: building precise, self-consistent frameworks and rejecting what doesn't fit.",
-    "descriptionBehaviour": "Together, Ti is the capacity to perceive *whether a system, argument or set of ideas is internally consistent*: a rational evaluation of structural integrity independent of external facts."
+    "descriptionBehaviour": "Together, Ti is the capacity to perceive *whether a system, argument or set of ideas is internally consistent*: a rational evaluation of structural integrity independent of external facts.",
+    "otherNames": {
+      "symbol": "white square",
+      "augusta": "structural logic",
+      "gulenko": {
+        "letter": "L",
+        "latin": "lex"
+      },
+      "wss": {
+        "name": "Laws",
+        "url": "https://worldsocionics.org/home/services/learn-socionics/introverted-thinking/"
+      }
+    }
   }
 }
