@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.6.1
+
+- New structural tests in `test/structure.test.js`, run by `npm test` after the smoke tests. They check the data against Model A's own rules rather than against another table:
+  - Stacks: for all 16 types, positions 3 to 8 follow from the leading and creative elements (role and vulnerable are the other element of the leading's and creative's pair in the same attitude; suggestive, mobilising, ignoring and demonstrative are role, vulnerable, leading and creative with the attitude changed). The creative is opposite to the leading in attitude and rationality, the leading agrees with the type's Extraverted or Introverted and Rational or Irrational poles, each stack has eight distinct elements and positions 1 to 8 once each, and the block and role labels are in order.
+  - Relations: for all 256 ordered pairs, the relation recorded in `relations.byType` is the one given by where the other type's leading and creative elements sit in the first type's stack.
+  - Both directions: the 192 symmetric entries are mutual, and the 64 supervisor, supervisee, benefactor and beneficiary entries pair correctly.
+  - Completeness: each type has 16 relation entries covering all 16 types once.
+- Cross-check: the function stacks, all 256 relations and the fifteen dichotomies match Tim Stephenson's [tetratypes-core](https://github.com/Timstephenson68/tetratypes-core) (TetraTypes) exactly. The two data sets were built independently and compared on 8 December 2026. One name differs: Mirage here is Illusionary there. The README has a new Cross-check section.
+- The test approach follows tetratypes-core's structural tests, with thanks to Tim Stephenson.
+- Tests and documentation only: no data or API change.
+
 ## 1.6.0
 
 - Added `otherNames` to all eight functions: what other schools and authors call the same information element. Four keys: `symbol` (Augusta's symbol in words, such as "white triangle"), `augusta` (her descriptive name in English, such as "intuition of time"), `gulenko` (`letter` and `latin`, such as T and tempus) and `wss` (`name` and `url`, the World Socionics Society's name and its page, such as Telos). The existing fields, including `name` and `slide`, are unchanged.
