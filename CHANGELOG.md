@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.2
+
+- Documentation only: the README, this changelog and a test comment now credit TetraTypes for tetratypes-core and the cross-check, rather than naming a person. Links are unchanged. No data, API or test change.
+
 ## 1.6.1
 
 - New structural tests in `test/structure.test.js`, run by `npm test` after the smoke tests. They check the data against Model A's own rules rather than against another table:
@@ -7,8 +11,8 @@
   - Relations: for all 256 ordered pairs, the relation recorded in `relations.byType` is the one given by where the other type's leading and creative elements sit in the first type's stack.
   - Both directions: the 192 symmetric entries are mutual, and the 64 supervisor, supervisee, benefactor and beneficiary entries pair correctly.
   - Completeness: each type has 16 relation entries covering all 16 types once.
-- Cross-check: the function stacks, all 256 relations and the fifteen dichotomies match Tim Stephenson's [tetratypes-core](https://github.com/Timstephenson68/tetratypes-core) (TetraTypes) exactly. The two data sets were built independently and compared on 8 December 2026. One name differs: Mirage here is Illusionary there. The README has a new Cross-check section.
-- The test approach follows tetratypes-core's structural tests, with thanks to Tim Stephenson.
+- Cross-check: the function stacks, all 256 relations and the fifteen dichotomies match [tetratypes-core](https://github.com/Timstephenson68/tetratypes-core) (TetraTypes) exactly. The two data sets were built independently and compared on 8 December 2026. One name differs: Mirage here is Illusionary there. The README has a new Cross-check section.
+- The test approach follows tetratypes-core's structural tests, with thanks to TetraTypes.
 - Tests and documentation only: no data or API change.
 
 ## 1.6.0

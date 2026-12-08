@@ -2,7 +2,7 @@
 // against Model A's own rules, no test framework required.
 // Run with: node test/structure.test.js
 //
-// The approach follows the structural tests in Tim Stephenson's tetratypes-core
+// The approach follows the structural tests in tetratypes-core
 // (https://github.com/Timstephenson68/tetratypes-core, MIT licence).
 
 'use strict';
