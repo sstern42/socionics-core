@@ -469,6 +469,12 @@ data.dichotomies // all 15 dichotomies keyed by id
 
 ---
 
+## Cross-check
+
+The function stacks, all 256 intertype relations and the fifteen dichotomies match Tim Stephenson's [tetratypes-core](https://github.com/Timstephenson68/tetratypes-core) (TetraTypes) exactly. The two data sets were built independently and compared on 8 December 2026. One name differs: the relation called Mirage here is called Illusionary there.
+
+---
+
 ## Background
 
 Socionics is a theory of personality and interpersonal relations developed by Aušra Augustinavičiūtė in the 1970s, building on Carl Jung's work on psychological types. It shares the familiar 16-type structure with MBTI but takes a different road: the function ordering differs, and the intertype relations system has no MBTI equivalent.
@@ -482,6 +488,8 @@ For a plain-English introduction to socionics, see the *Socionics Made Simple* K
 ## Contributing
 
 Corrections, additional attributes, and translations are welcome. Please open an issue before submitting a PR for anything beyond a data fix.
+
+Run the tests with `npm test`. Alongside the smoke tests, `test/structure.test.js` checks every function stack and all 256 intertype relations against Model A's own rules: each stack must follow from its leading and creative elements, and each relation from where the other type's leading and creative elements sit in the first type's stack. The approach follows the structural tests in tetratypes-core, with thanks to Tim Stephenson.
 
 ## Licence
 
